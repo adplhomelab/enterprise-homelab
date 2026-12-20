@@ -1,15 +1,12 @@
-﻿# Enterprise HomeLab
+# Enterprise HomeLab
 
-Laboratoire personnel de systemes, reseaux et cybersecurite,
-realise en parallele de ma formation TRSVC a l'ENI.
+Laboratoire personnel de systèmes, réseaux et cybersécurité, réalisé en parallèle de ma formation TRSVC à l'ENI.
 
 ## Le projet
 
-Simulation de l'evolution du systeme d'information d'une PME
-fictive de 30 collaborateurs, completee par des explorations
-techniques personnelles.
+Ma petite PME fictive d'une trentaine de personnes ! Un espace d'application, de pratique et d'expérimentations en tout genre.
 
-## Mission 001 - Restructuration du reseau local
+## Mission 001 - Restructuration du réseau local
 
 Maquette Cisco Packet Tracer.
 
@@ -22,13 +19,13 @@ flowchart TD
     S -.-> X[VLAN 51 - Ports inutilises]
 ```
 
-### Fonctionnalites mises en oeuvre
+### Fonctionnalités mises en œuvre
 
 - Segmentation par VLAN
 - Routage inter-VLAN
 - Attribution dynamique des adresses IP
-- Filtrage des acces par ACL
-- Desactivation et isolation des ports inutilises
+- Filtrage des accès par ACL
+- Désactivation et isolation des ports inutilises
 
 ### Documentation
 
@@ -38,21 +35,46 @@ flowchart TD
 - [Tests de validation](entreprise/tests/validation.md)
 - [Maquette Packet Tracer](entreprise/packet-tracer/)
 
+### Accès à la maquette
+
+Mot de passe de démonstration : `test`.
+
+Ce mot de passe est exclusivement réservé à la simulation
+Packet Tracer et ne doit pas être utilisé en production.
+
+
 ### Limites actuelles
 
-Infrastructure simulee, sans connexion Internet ni validation
-de charge en environnement reel.
+Infrastructure simulée, sans connexion Internet ni validation
+de charge en environnement réel.
+
+## Mission 002 - Infrastructure virtualisée
+
+Mise en place d'un serveur de fichiers Debian et d'un premier poste Windows 11 Pro sur un réseau privé VMware.
+
+- Partage de fichiers authentifié.
+- Gestion des permissions et contrôle des accès.
+- Tests de connexion, de lecture, d'écriture et de refus d'accès.
+
+### Documentation
+
+- [Fiche de mission](entreprise/missions/002-partage-fichiers.md)
+- [Architecture virtualisée](entreprise/architecture/virtualisation.md)
+- [Tests de validation](entreprise/tests/validation-samba.md)
+
 
 ## Explorations personnelles
+
+Quelques projets d'expérimentation :
 
 - Git et gestion des versions
 - Ansible
 - Collaboration Windows/Linux
-- Wi-Fi, BYOD et objets connectes
-- Integration des agents IA en entreprise
+- Wi-Fi, BYOD et objets connectés
+- Intégration des agents IA en entreprise
 
-## Demarche
+## Ma démarche
 
-Concevoir, implementer, tester, depanner et documenter.
-Assistance IA utilisee pour certaines configurations et
-la documentation, avec une progression vers l'autonomie.
+Casser et remonter un maximum de VM. Gagner en pratique.
+
+Assistance IA pour certaines configurations et la documentation, ainsi que pour générer des bugs et des scénarios de panne.
