@@ -6,6 +6,8 @@ Laboratoire personnel de systèmes, réseaux et cybersécurité, réalisé en pa
 
 Ma petite PME fictive d'une trentaine de personnes ! Un espace d'application, de pratique et d'expérimentations en tout genre.
 
+**[HQ-V02 · Les quatre plans de câblage](entreprise/architecture/hq-v02/README.md)** — La maquette compte désormais 28 postes, un laboratoire de formation et un atelier industriel simulé.
+
 ## Mission 001 - Restructuration du réseau local
 
 Maquette Cisco Packet Tracer.
@@ -37,11 +39,7 @@ flowchart TD
 
 ### Accès à la maquette
 
-Mot de passe de démonstration : `test`.
-
-Ce mot de passe est exclusivement réservé à la simulation
-Packet Tracer et ne doit pas être utilisé en production.
-
+Les accès de démonstration sont réservés à la simulation dans Packet Tracer.
 
 ### Limites actuelles
 
