@@ -2,15 +2,22 @@
 
 Laboratoire personnel de systèmes, réseaux et cybersécurité, réalisé en parallèle de ma formation TRSVC à l'ENI.
 
-## Le projet
+## Le réseau de la PME · HQ-V02
 
-Ma petite PME fictive d'une trentaine de personnes ! Un espace d'application, de pratique et d'expérimentations en tout genre.
+J’ai installé les 28 postes d’une PME fictive sur quatre zones dans Cisco Packet Tracer. Le local informatique du premier étage regroupe les trois serveurs du siège et le commutateur qui relie les bureaux, la salle de formation et l’atelier.
 
-**[HQ-V02 · Les quatre plans de câblage](entreprise/architecture/hq-v02/README.md)** — La maquette compte désormais 28 postes, un laboratoire de formation et un atelier industriel simulé.
+[![Schéma HQ-V02. Le commutateur multicouche du R+1 dessert les deux étages de bureaux, le laboratoire des combles et l’atelier industriel.](entreprise/architecture/hq-v02/architecture.svg)](entreprise/architecture/hq-v02/architecture.svg)
+
+**[Ouvrir les quatre plans de câblage](entreprise/architecture/hq-v02/README.md)** · **[Télécharger HQ-V02.pkt](entreprise/packet-tracer/HQ-V02.pkt?raw=true)** · [Version initiale HQ-V01.pkt](entreprise/packet-tracer/HQ-V01.pkt)
+
+**État de la maquette.** Les équipements sont placés et les câbles tracés. Les ports indiqués sur le schéma suivent le plan prévu. Je dois encore vérifier les liaisons, mettre en service les nouveaux ports et tester l’isolement du poste invité après son déplacement au rez-de-chaussée.
 
 ## Mission 001 - Restructuration du réseau local
 
-Maquette Cisco Packet Tracer.
+La première version du réseau s’appuyait sur un routeur et un commutateur. J’y ai mis en place la segmentation qui sert de point de départ à l’extension du siège.
+
+<details>
+<summary>Réseau initial · HQ-V01 et ses quatre VLAN</summary>
 
 ```mermaid
 flowchart TD
@@ -18,8 +25,10 @@ flowchart TD
     S --> U[VLAN 10 - Collaborateurs]
     S --> V[VLAN 20 - Serveurs]
     S --> G[VLAN 30 - Visiteurs]
-    S -.-> X[VLAN 51 - Ports inutilises]
+    S -.-> X[VLAN 51 - Ports inutilisés]
 ```
+
+</details>
 
 ### Fonctionnalités mises en œuvre
 
@@ -27,7 +36,7 @@ flowchart TD
 - Routage inter-VLAN
 - Attribution dynamique des adresses IP
 - Filtrage des accès par ACL
-- Désactivation et isolation des ports inutilises
+- Désactivation et isolation des ports inutilisés
 
 ### Documentation
 
@@ -35,7 +44,7 @@ flowchart TD
 - [Plan d'adressage](entreprise/architecture/plan-adressage.md)
 - [Configurations Cisco](entreprise/configurations/)
 - [Tests de validation](entreprise/tests/validation.md)
-- [Maquette Packet Tracer](entreprise/packet-tracer/)
+- [Maquette initiale HQ-V01](entreprise/packet-tracer/HQ-V01.pkt)
 
 ### Accès à la maquette
 
